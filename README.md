@@ -1,17 +1,33 @@
 # vxdatalabs
 
-TPM who builds. I got tired of waiting for the right tools, so I wrote them: alerts that never sleep, scanners that rank the noise, and a vision model that reads charts. Python first, shipped and running.
+TPM who builds.
 
-## Projects
+I solve business problems with English and computer science.
 
-- **[news-alert-system](https://github.com/vxdatalabs/news-alert-system)**: always-on stock headline alerts. Finnhub → Telegram/Discord, running as a systemd service on Oracle Cloud.
-- **[wyckoff-chart-labeler](https://github.com/vxdatalabs/wyckoff-chart-labeler)**: upload a chart, a vision model labels Wyckoff structure, and the overlay snaps to real candles.
-- **[momentum-scanner](https://github.com/vxdatalabs/momentum-scanner)**: ranks swing-momentum setups, then checks if the options are actually worth trading.
+Technical Program Manager and Data Scientist building practical AI systems, intelligent automation and data-driven applications.
+
+Learn. Build. Test. Publish.
+
+## Featured Projects
+
+- **[news-alert-system](https://github.com/vxdatalabs/news-alert-system)**: Cloud-deployed financial news monitoring and notification service.
+- **[wyckoff-chart-labeler](https://github.com/vxdatalabs/wyckoff-chart-labeler)**: Multimodal AI combining computer vision, OCR and structured model outputs.
+- **[momentum-scanner](https://github.com/vxdatalabs/momentum-scanner)**: Configurable quantitative ranking engine with options liquidity analysis.
+
+## Engineering Interests
+- Applied AI and agentic systems
+- LLM evaluation and observability
+- Cloud architecture and automation
+- Data engineering and financial intelligence
 
 ## Toolbox
 
-Python · SQL · AWS · LangChain · Streamlit · pandas · systemd
+Python · SQL · AWS · Oracle Cloud · LangChain · Streamlit · pandas · Linux
 
 ## Background
 
-PMP · PMI-ACP · AWS ML Engineer Associate · AWS AI Practitioner
+Master's in Data Science · PMP · PMI-ACP
+- AWS Certified Machine Learning Engineer – Associate
+- AWS Certified AI Practitioner
+- AWS Certified AI Business Strategist
+- AWS Certified Cloud Practitioner
