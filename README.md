@@ -13,6 +13,7 @@ Learn. Build. Test. Publish.
 - **[news-alert-system](https://github.com/vxdatalabs/news-alert-system)**: Cloud-deployed financial news monitoring and notification service.
 - **[wyckoff-chart-labeler](https://github.com/vxdatalabs/wyckoff-chart-labeler)**: Multimodal AI combining computer vision, OCR and structured model outputs.
 - **[momentum-scanner](https://github.com/vxdatalabs/momentum-scanner)**: Configurable quantitative ranking engine with options liquidity analysis.
+- **[pluto-swing-signal-engine]([https://github.com/vxdatalabs/momentum-scanner](https://github.com/vxdatalabs/pluto-swing-signal-engine)**: Configurable quantitative ranking engine with options liquidity analysis.
 
 ## Engineering Interests
 - Applied AI and agentic systems
